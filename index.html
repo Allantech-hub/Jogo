@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Space Shooter - Megamania Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="top-bar">
+                <div id="score">SCORE: 0</div>
+                <div id="high-score">HI: 0</div>
+                <div id="lives">LIVES: 3</div>
+            </div>
+            <div id="bottom-bar">
+                <div id="energy-bar-container">
+                    <div id="energy-bar"></div>
+                </div>
+                <div id="wave-info">WAVE 1</div>
+            </div>
+        </div>
+        
+        <button id="btn-pause-ingame" style="position:absolute; top:10px; right:10px; z-index:10; padding:5px 10px; font-size:10px; display:none;">PAUSE</button>
+
+        <!-- Telas de Estado -->
+        <div id="screen-start" class="screen">
+            <h1>MEGAMANIA</h1>
+            <h2>CLONE</h2>
+            <p>Use as setas para mover e espaço para atirar.</p>
+            <p>Mobile: Arraste o dedo para mover (tiro automático).</p>
+            <button id="btn-start">INICIAR (Clique ou Toque)</button>
+            <p class="space-fact" style="margin-top: 30px; font-size: 8px; color: #aaa; font-style: italic; max-width: 80%; line-height: 1.4;"></p>
+        </div>
+
+        <div id="screen-gameover" class="screen hidden">
+            <h1>GAME OVER</h1>
+            <p id="final-score">SCORE: 0</p>
+            <button id="btn-restart">RESTART</button>
+            <p class="space-fact" style="margin-top: 30px; font-size: 8px; color: #aaa; font-style: italic; max-width: 80%; line-height: 1.4;"></p>
+        </div>
+
+        <div id="screen-pause" class="screen hidden" style="background-color: rgba(0, 0, 0, 0.6);">
+            <h1>PAUSADO</h1>
+            <button id="btn-resume">RETOMAR</button>
+            <p class="space-fact" style="margin-top: 30px; font-size: 8px; color: #aaa; font-style: italic; max-width: 80%; line-height: 1.4;"></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
